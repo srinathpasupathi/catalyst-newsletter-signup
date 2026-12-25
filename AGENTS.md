@@ -25,7 +25,7 @@ Double opt-in newsletter signup on Catalyst by Zoho. One Advanced I/O function t
 - Do not add `zcatalyst-sdk-node`. It has been [deprecated since 1 October 2026](https://docs.catalyst.zoho.com/en/announcements/2026/js-sdk-launch/).
 - Pass `scope` to every `zcAuth.init`, and `app` to every component. Always pass the app to the service class, so calls run with the scope you chose.
 - The mail package exports `Mail`. `sendMail` takes `from_email`, `to_email`, `subject`, `content`, `html_mode`, `cc`, `bcc`, `reply_to`, `display_name` and `attachments`. There is no field for headers, so no `List-Unsubscribe` header.
-- `executeZCQLQuery` returns rows wrapped as `{ TableName: { ... } }`. Numbers come back as text. By default a query returns at most 300 rows by default and takes at most five conditions by default.
+- `executeZCQLQuery` returns rows wrapped as `{ TableName: { ... } }`. Numbers come back as text. By default, a query returns at most 300 rows and takes at most five conditions.
 - By default a table takes two unique VarChar columns, and `Signups` uses both. A third was refused with `INVALID_OPERATION`.
 - `=` in ZCQL ignores upper and lower case, a unique column does not. Keys here are lower case only, and addresses are looked up by hash.
 - Row IDs do not follow the order of the inserts.
