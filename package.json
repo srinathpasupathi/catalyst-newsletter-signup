@@ -1,0 +1,13 @@
+{
+  "name": "catalyst-newsletter-signup",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Double opt-in newsletter signup on Catalyst by Zoho",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/newsletter",
+    "dev": "node dev/server.js",
+    "test": "node --test test/*.test.js"
+  }
+}

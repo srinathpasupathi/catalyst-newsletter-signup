@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "targets": ["newsletter"],
+    "ignore": [],
+    "source": "functions"
+  }
+}

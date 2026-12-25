@@ -1,0 +1,17 @@
+{
+  "deployment": {
+    "name": "newsletter",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "OWNER_KEY": "replace-me",
+      "LINK_SECRET": "replace-me",
+      "PUBLIC_URL": "https://YOUR_APP_DOMAIN/server/newsletter",
+      "MAIL_FROM": "news@example.com",
+      "SEND_EMAIL": "false"
+    }
+  },
+  "execution": {
+    "main": "index.js"
+  }
+}

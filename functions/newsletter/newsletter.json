@@ -1,0 +1,8 @@
+{
+  "listName": "Example News",
+  "consentText": "Yes, send me the Example News newsletter, about once a month. I can unsubscribe at any time.",
+  "allowedOrigins": ["https://www.example.com"],
+  "linkHours": 48,
+  "emailsPerAddressPerDay": 3,
+  "signupsPerVisitorPerHour": 10
+}

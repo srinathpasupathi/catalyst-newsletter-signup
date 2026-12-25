@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Newsletter form</title>
+  <style>
+    :root { color-scheme: light dark; font: 16px/1.5 system-ui, sans-serif; }
+    body { margin: 0 auto; max-width: 34rem; padding: 1rem; }
+    form { display: grid; gap: 1rem; }
+    label { display: grid; gap: .25rem; }
+    .check { display: flex; gap: .6rem; align-items: start; }
+    .check input { flex: none; width: 1.2rem; height: 1.2rem; margin: .15rem 0 0; }
+    input[type=email], button { font: inherit; padding: .6rem; }
+    button { justify-self: start; }
+    .trap { position: absolute; left: -100vw; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Newsletter</h1>
+    <!-- Copy from here. Put the address of your function in "action". -->
+    <form method="post" action="https://YOUR_APP_DOMAIN/server/newsletter/signup">
+      <label>Email
+        <input name="email" type="email" autocomplete="email" maxlength="254" required>
+      </label>
+      <!-- Keep these words the same as consentText in newsletter.json: that is what gets recorded. -->
+      <label class="check">
+        <input name="agree" type="checkbox" value="yes" required>
+        <span>Yes, send me the Example News newsletter, about once a month. I can unsubscribe at any time.</span>
+      </label>
+      <!-- People do not see this field. Bots fill it in. -->
+      <label class="trap" aria-hidden="true">Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label>
+      <button>Sign up</button>
+    </form>
+    <!-- To here. -->
+  </main>
+</body>
+</html>
